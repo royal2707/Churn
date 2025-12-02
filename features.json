@@ -1,0 +1,22 @@
+{
+    "ui_features": [
+        "total_orders",
+        "orders_per_month",
+        "recency_days",
+        "avg_order_value"
+    ],
+    "model_features": [
+        "total_orders",
+        "total_amount",
+        "avg_order_value",
+        "avg_quantity",
+        "recency_days",
+        "tenure_days",
+        "orders_per_month",
+        "avg_rating",
+        "num_restaurants",
+        "most_common_payment",
+        "city",
+        "gender"
+    ]
+}
